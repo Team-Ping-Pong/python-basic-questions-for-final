@@ -41,6 +41,10 @@ An angle of 0 degrees points to the right, and angles increase counterclockwise.
 
 **Complete the five missing lines in the program.**
 
+## Expected output
+
+![Six-axis radar chart with a blue outline and red and green score markers](expected.png)
+
 ## Code
 
 ```python

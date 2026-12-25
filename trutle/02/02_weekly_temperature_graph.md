@@ -21,6 +21,10 @@ The graph must satisfy the following requirements:
 
 **Complete the five missing lines in the program.**
 
+## Expected output
+
+![Weekly temperature graph with seven red data points connected by a blue line](exprected.png)
+
 ## Code
 
 ```python

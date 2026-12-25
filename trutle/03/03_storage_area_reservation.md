@@ -22,6 +22,10 @@ The following rules must be satisfied:
 
 **Identify and mark all erroneous lines in the following program. You are not required to correct them.** Errors may include incorrect calculations, logical errors, invalid function arguments or incorrect use of Turtle methods. The number of errors is not provided.
 
+## Expected output
+
+![Two rows of warehouse compartments marked with red Xs or green dots](expected.png)
+
 ## Code
 
 ```python

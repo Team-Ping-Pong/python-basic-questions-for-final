@@ -18,6 +18,10 @@ The distance between two consecutive squares is specified by the `gap` parameter
 
 **Complete the five missing lines in the program.**
 
+## Expected output
+
+![Four square tiles with diagonal lines and colored dots at their centers](expected.png)
+
 ## Code
 
 ```python
