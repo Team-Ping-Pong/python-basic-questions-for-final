@@ -7,6 +7,7 @@ Exam-style Python exercises for Computer Programming students, prepared for coll
 | Topic | What you'll practice |
 |---|---|
 | [Turtle graphics](trutle/README.md) | Drawing shapes, plotting data, and debugging graphics programs |
+| [OOP](oop/README.md) | OOP |
 
 ## How to practice
 
